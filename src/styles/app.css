@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-frame-bg: #090b10;
+  --color-frame-surface: #11141a;
+  --color-frame-primary: #c4f05d;
+  --font-sans: "DM Sans", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #090b10;
+  color: #f4f5f7;
+  font-family: "DM Sans", sans-serif;
+}
+h1, h2, h3, .brand { font-family: "Manrope", sans-serif; }
+.poster { aspect-ratio: 2 / 3; }
+.soft-grid {
+  background-image:
+    linear-gradient(#ffffff05 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff05 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+.hero-glow {
+  opacity: .7;
+  background:
+    radial-gradient(ellipse at 78% 30%, #485d2a55, transparent 38%),
+    radial-gradient(ellipse at 0% 100%, #53262d66, transparent 45%);
+}
+.filter-select {
+  border: 1px solid rgb(255 255 255 / .1);
+  border-radius: .75rem;
+  background: #090b10;
+  color: #d4d4d8;
+  padding: .75rem;
+  font-size: .75rem;
+  outline: none;
+}
+.filter-select:focus { border-color: #c4f05d80; }
+.filter-select option { background: #11141a; color: white; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: #343741; border-radius: 10px; }
