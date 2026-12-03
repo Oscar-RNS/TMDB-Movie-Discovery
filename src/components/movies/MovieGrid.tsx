@@ -1,4 +1,4 @@
-import { LoaderCircle, Film } from 'lucide-react'
+import { Film } from 'lucide-react'
 import type { Movie } from '../../features/movies/types'
 import { MovieCard } from './MovieCard'
 

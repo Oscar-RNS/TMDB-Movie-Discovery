@@ -1,5 +1,5 @@
 import { useDeferredValue, useState } from 'react'
-import { Search, RotateCcw, LoaderCircle } from 'lucide-react'
+import { Search, RotateCcw } from 'lucide-react'
 import { MovieGrid } from '../../../components/movies/MovieGrid'
 import { DiscoverHero } from '../../../components/movies/DiscoverHero'
 import { useDiscoverMovies, useGenres, useMovieSearch, useMovies } from '../hooks/useMovies'
