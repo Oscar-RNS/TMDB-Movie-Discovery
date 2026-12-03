@@ -1,0 +1,8 @@
+# Dependencias y compilados
+node_modules
+dist
+
+# Variables de entorno (ignora tanto el .env raíz como tmdb-backend/.env)
+.env
+*.env
+!.env.example
